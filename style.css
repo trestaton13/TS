@@ -1,0 +1,883 @@
+/* Primary Colors for website: Gold-#D1A958 Black-#232324 Dark Gray-#303031 Light Gray-#D9D9D9 White-#FFFFFF */
+/* Font for website: Inter, Cinzel */
+
+body {
+    
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif; /* Body font */;
+    color: #FFFFFF;
+    background-color: #232324;
+    line-height: 1.6;
+}
+
+/* Font for headers */
+
+h1, h2, h3 {
+    font-family: 'Cinzel', serif; /* Heading font */
+    color: #FFFFFF;
+    text-align: left;
+    letter-spacing: 1px;
+}
+
+/*Navigation bar*/
+
+nav{
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 19px 70px;
+    background-color: #303031;
+    border-bottom: 4px solid #D1A958;
+}
+
+nav a{
+    color: #FFFFFF;
+    text-decoration: none;
+    font:100% "Cinzel", serif;
+    Font-size: 25px;
+}
+
+nav a:hover{
+    color: #D1A958;
+}
+
+/* HOMEPAGE*/
+
+/* Grid Layout for Featured Work & Portfolio */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px; 
+}
+
+.homepage-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr; /* Center column is wider */
+    gap: 20px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 3px auto;
+    padding: 0;
+}
+
+/* Forces every image to stay neat, uniform, and contained */
+.homepage-gallery img {
+    width: 100%;
+    height: 350px;           
+    object-fit: cover;       
+    border-radius: 6px;
+    border: 1px solid #303031;
+}
+
+/* Card Styles for Services Section */
+
+h2 a{
+    text-decoration: none;
+    Color:#FFFFFF
+}
+
+h2 a:hover {
+    color: #D1A958; 
+}
+
+.services-section {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 20px;
+}
+
+/* Creates a responsive 3-column grid that automatically stacks on smaller screens */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* Individual Card Styling */
+.service-card {
+    background-color: #303031; /* Dark card background matching nav */
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #444444;
+}
+
+
+
+/* Card Image Sizing */
+.service-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: fill; 
+    display: block;
+}
+
+/* Card Text Banner at the Bottom */
+.service-card p {
+    background-color: #D9D9D9; /* Clean light contrast banner */
+    color: #232324;
+    padding: 1rem;
+    margin: 0;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.05rem;
+}
+
+/* Review Box Section */
+
+.review-section {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 20px;
+}
+
+.review-box {
+    max-width: 800px;
+    margin: 4rem auto;
+    padding: 2rem;
+    background-color: #D9D9D9;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px #000000;
+    font-family: 'Cinzel', serif;
+    color: #232324;
+}
+
+/* call to action section */
+.cta-section {
+    background-color: #303031; 
+    border: 1px solid #444444;
+    border-top: 4px solid #D1A958; /* Adds a gold accent bar at the top */
+    border-radius: 8px;
+    text-align: center;
+    padding: 3.5rem 2rem;
+    margin: 4rem auto;
+    max-width: 900px;
+}
+
+.cta-section h2 {
+    font-family: 'Cinzel', serif;
+    color: #FFFFFF;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    text-align: center; 
+}
+
+.cta-section p {
+    color: #CCCCCC;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.05rem;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+    line-height: 1.6;
+}
+
+/* Button container layout */
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+/* Primary Gold Button */
+.btn-gold {
+    background-color: #D1A958;
+    color: #232324;
+    padding: 0.8rem 1.8rem;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Portfolio section */
+.studio-gallery-section {
+    padding: 0 50px;
+    margin-bottom: 6rem;
+}
+
+.studio-gallery-section h3 {
+    text-align: center;
+    color: #D1A958;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    font-family: 'Inter', sans-serif;
+}
+
+/* The 4-Column Bento Grid */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+    grid-auto-rows: 200px;               
+    grid-auto-flow: dense;              
+    gap: 16px;
+}
+
+.tile {
+    margin: 0;
+}
+
+.tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        
+    object-position: center 20%; 
+    border-radius: 8px;
+    display: block;
+}
+
+
+/* STUDIO PHOTOGRAPHS custom cropping positions */
+.camri-car img {
+    object-position: center 25%; 
+}
+
+.red-2 img {
+    object-position: center 40%; 
+}
+
+.photoshoot-2 img {
+    object-position: center 70%;
+}
+
+.balloon-26 img {
+    object-position: center 35%;
+}
+
+.sign-2 img {
+    object-position: center 25%; 
+}
+
+.sign-3 img {
+    object-position: center 10%;
+}
+
+.tile.tall.kiaraSadness-floor img {
+    object-position: center 40%;
+}
+
+.tile.tall.jpg-5 img {
+    object-position: center 30%;
+}
+
+.tile.tall.jpg-1 img {
+    object-position: center 50%;
+}
+
+.tile.tall.Alex-purse img {
+    object-position: center 15%;
+}
+
+.tile.tall.Alex-flowers img {
+    object-position: center 12%;
+}
+
+.tile.jpg-6 img {
+    object-position: center ;
+}
+
+.tile.tall.jpg-8 img {
+    object-position: center 30%;
+}
+
+.tile.jpg-9 img {
+    object-position: center 25%;
+}
+
+.tile.tall.jpg-18 img {
+    object-position: center 5%;
+}
+
+.tile.tall.Kiara_Alex.wide img{
+    object-position: center 20%;
+    
+}
+
+/* Graphic design custom cropping positions */
+.billboard-mockup img {
+    object-position: center 45%;
+}
+
+.menu-board img {
+    object-position: center 55%;
+}
+
+.flyer-mockup img {
+    object-position: 45% center;
+}
+
+.tile.nature img {
+    object-fit: fill;
+}
+
+.tile.elephant img {
+    object-fit: fill;
+}
+
+.tile.tall.dessert-menu.Graphic-Design img {
+    object-position: center 55%;
+}
+
+.tile.envelope-mockup.Graphic-Design img {
+    object-position: center 50%;
+}
+
+
+.tile.business-card.Graphic-Design img {
+    object-position: center 60%;
+}
+
+.tile.tall.receipt.Graphic-Design img {
+    object-position: center 50%;
+}
+/* App prototype section */
+.tile img,
+.tile video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    box-shadow: 0 4px 12px #000000;
+}
+    
+/* Bento Layout Variations for Hero Photos */
+.wide { grid-column: span 2; }
+.tall { grid-row: span 2; }
+.big  { grid-column: span 2; grid-row: span 2; }
+
+
+
+
+/* 1. Hide the raw radio buttons visually */
+.Portfolio input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+}
+
+/* 2. Filter Buttons Layout */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+    justify-content: left;
+}
+
+.filters label {
+    padding: 8px 16px;
+    border: 2px solid #D1A958;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #232324;
+    color: #FFFFFF;
+}
+
+/* 3. Active Button State Highlighting */
+#all:checked ~ .filters label[for="all"],
+#Photography:checked ~ .filters label[for="Photography"],
+#Graphic-Design:checked ~ .filters label[for="Graphic-Design"],
+#App-Prototype:checked ~ .filters label[for="App-Prototype"] {
+    background-color: #D1A958;
+    border-color: #D1A958;
+    color: #232324;
+}
+
+
+/* When Photography filter is checked */
+#Photography:checked ~ .graphic-sec,
+#Photography:checked ~ .app-sec {
+    display: none;
+}
+
+/* When Graphic Design filter is checked */
+#Graphic-Design:checked ~ .photography-sec,
+#Graphic-Design:checked ~ .app-sec {
+    display: none;
+}
+
+/* When App Prototype filter is checked */
+#App-Prototype:checked ~ .photography-sec,
+#App-Prototype:checked ~ .graphic-sec {
+    display: none;
+}
+
+
+
+
+
+/* services & packages section */
+
+.outdoor-row,
+.studio-row,
+.event-row,
+.graphic-design-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Exactly 2 equal columns */
+    gap: 4rem;
+    align-items: center;
+    padding: 0 50px;
+    margin-bottom: 2rem;
+}
+
+/* 2. Control Image Sizing (Stops images from breaking layout) */
+.outdoor-image img, 
+.studio-image img, 
+.event-image img, 
+.graphic-design-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    box-shadow: 0 4px 15px #000000;
+}
+
+.graphic-design-image img {
+    margin-bottom: 1.5rem; /* Spaces out the two graphic design stacked images */
+}
+
+/* Package Card Styling */
+.package-card {
+    background-color: #1a1a1a;
+    border: 1px solid #D1A958; 
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1.2rem;
+    box-shadow: 0 4px 12px #000000;
+}
+
+
+
+/* *= shortcut for selecting all package details at once*/
+
+[class*="-package-details"] h2 {
+    text-align: center;
+    color: #D1A958; 
+    margin-bottom: 1.5rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.8rem;
+}
+
+/* Card Titles & Text */
+[class*="-package-details"] strong {
+    display: block;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.1rem;
+    color: #FFFFFF;
+    margin-bottom: 0.4rem;
+}
+
+[class*="-package-details"] ul {
+    list-style: none;
+    padding: 0;      
+    margin: 0;
+}
+
+[class*="-package-details"] li {
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    color: #CCCCCC;
+    font-size: 0.9rem;
+    margin-bottom: 0.2rem;
+}
+
+/* Section Dividers */
+hr.section-divider {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #D1A958, transparent);
+    width: 85%;
+    margin: 5rem auto;
+}
+/* Booking form section */
+
+main h1 {
+    text-align: left;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    margin-top: 2rem;
+}
+
+.subtitle {
+    text-align: center;
+    color: #CCCCCC;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 2rem;
+}
+
+/* 1. Main Booking Card Box */
+.booking-box {
+    max-width: 650px;
+    margin: 2rem auto 5rem auto;
+    padding: 2.5rem;
+    background-color: #1a1a1a;   
+    border: 1px solid #D1A958; 
+    border-radius: 12px;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    box-shadow: 0 4px 15px #000000;
+}
+
+/* 2. Fieldsets & Section Legends */
+.booking-box fieldset {
+    border: 1px solid #D1A958;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    background-color: #232324;
+}
+
+.booking-box legend {
+    color: #D1A958;  
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0 8px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* 3. Labels and Text Spacing */
+.booking-box label {
+    display: block;
+    color: #FFFFFF;
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+    font-weight: 500;
+}
+
+.booking-box .note {
+    font-size: 0.85rem;
+    color: #A0A0A0;
+    margin-top: -0.5rem;
+    margin-bottom: 1.2rem;
+    font-style: italic;
+}
+
+/* 4. Form Inputs, Select Dropdowns, and Textareas */
+.booking-box input[type="text"],
+.booking-box input[type="tel"],
+.booking-box input[type="email"],
+.booking-box input[type="date"],
+.booking-box input[type="time"],
+.booking-box select,
+.booking-box textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 1.2rem;
+    background-color: #1a1a1a;
+    border: 1px solid #444444;
+    border-radius: 6px;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+   
+}
+
+/* Dropdown Option Groups & Items */
+.booking-box select optgroup {
+    background-color: #1a1a1a;
+    color: #D1A958;
+    font-weight: bold;
+}
+
+.booking-box select option {
+    background-color: #232324;
+    color: #FFFFFF;
+}
+
+
+
+/*  Gold Submit Button */
+.booking-box input[type="submit"] {
+    width: 100%;
+    background-color: #D1A958;
+    color: #232324;
+    border: none;
+    padding: 14px 20px;
+    font-size: 1.05rem;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px #000000;
+}
+
+.booking-box input[type="submit"]:hover {
+    background-color: #FFFFFF;
+    color: #232324;
+}
+
+
+
+/* About Me Section */
+.about-me-section{
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 3.5rem;
+    align-items: center;
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0;
+}
+
+.about-me-image img{
+    
+    width: 100%;
+    height: 700px;           
+    object-fit: cover;       
+    border-radius: 6px;
+    border: 1px solid #303031;
+}
+
+.about-me-box{
+    background-color: #D1A958; 
+    overflow: hidden;
+    padding: 3rem;
+    color: #232324;
+    font-size: 1.09rem;
+}
+footer {
+    background-color: #303031;
+    color: #FFFFFF;
+    text-align: left;
+    padding: 24px 16px;
+    font-size: 14px;
+}
+
+footer a {
+    color: #D1A958;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Hero Banner Slideshow */
+.hero {
+    position: relative;
+    margin-top: 2rem;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #000000;
+}
+
+.hero img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+}
+
+.hero-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 36px;
+    line-height: 1;
+    padding: 8px 18px;
+    background-color: rgba(35, 35, 36, 0.85);
+    color: #D1A958;
+    border: 1px solid #D1A958;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.hero-arrow:hover {
+    background-color: #D1A958;
+    color: #232324;
+}
+
+.hero-arrow.left {
+    left: 16px;
+}
+
+.hero-arrow.right {
+    right: 16px;
+}
+
+.hero img {
+        height: 700px;
+    }
+
+    .hero-arrow {
+        font-size: 24px;
+        padding: 6px 12px;
+    }
+/* DESKTOP*/
+@media screen and (min-width: 1025px) {
+    .gallery {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* TABLET*/
+@media screen and (max-width: 1024px) {
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 16px 30px;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    /* Homepage 3-photo showcase adjusts height smoothly */
+    .homepage-gallery img {
+        height: 260px;
+    }
+
+    /* Portfolio Bento Grid shifts from 4 columns to 2 columns */
+   
+
+    /* Services & Packages rows tighten spacing */
+    .outdoor-row,
+    .studio-row,
+    .event-row,
+    .graphic-design-row {
+        gap: 2rem;
+        padding: 0 20px;
+    }
+
+    /* About Me section adjusts padding and photo height */
+    .about-me-section {
+        padding: 0 30px;
+        gap: 2rem;
+    }
+
+    .about-me-image img {
+        object-position: center 35%;
+        height: 500px;
+    }
+}
+
+/* 3. PHONE */
+@media screen and (max-width: 600px) {
+    /* Stack navigation cleanly on phones */
+    nav {
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+
+    main {
+        padding: 0 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    
+
+    /* Stack Homepage 3-photo gallery into 1 column */
+    .homepage-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .homepage-gallery img {
+        height: 270px;
+    }
+
+    /* Prevent horizontal scroll on narrow phones */
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .review-box {
+        padding: 1.25rem;
+        margin: 2rem auto;
+    }
+
+    .cta-section {
+        padding: 2rem 1.25rem;
+        margin: 2rem 15px;
+    }
+
+    /* Stack Portfolio Bento Grid into 1 single column */
+    .studio-gallery-section {
+        padding: 0;
+        margin-bottom: 3rem;
+    }
+
+  .gallery {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        gap: 16px;
+    }
+
+    .wide, .big, .tall {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    /* Stack Services & Packages 2-column rows into 1 column */
+    .outdoor-row,
+    .studio-row,
+    .event-row,
+    .graphic-design-row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 0;
+    }
+
+    /* Ensures photo always appears ABOVE packages on Studio & Graphic Design rows */
+    .studio-image,
+    .graphic-design-image {
+        order: -1;
+    }
+
+    /* Stack About Me photo and gold bio box vertically */
+    .about-me-section {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+        margin: 2rem auto;
+        gap: 1.5rem;
+    }
+
+    .about-me-image img {
+        height: auto;
+        max-height: 450px;
+    }
+
+    .about-me-box {
+        padding: 1.5rem;
+        font-size: 1rem;
+    }
+
+    /* Fit Contact & Booking form comfortably on mobile */
+    .booking-box {
+        padding: 1.25rem;
+        margin: 1.5rem 15px 3rem 15px;
+    }
+
+    .booking-box fieldset {
+        padding: 1rem;
+    }
+}
